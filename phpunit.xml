@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <phpunit xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
          xsi:noNamespaceSchemaLocation="vendor/phpunit/phpunit/phpunit.xsd"
-         bootstrap="vendor/autoload.php"
+         bootstrap="tests/bootstrap.php"
          colors="true"
 >
     <testsuites>
@@ -20,7 +20,6 @@
     <php>
         <env name="APP_ENV" value="testing"/>
         <!-- Valeurs factices réservées aux tests : aucune clé réelle, aucun appel à Stripe. -->
-        <env name="APP_KEY" value="base64:bWOaluOGcJtdNcZ8al4Q4LOSesQviERFBZY6eaHUA9s="/>
         <env name="STRIPE_SECRET_KEY" value="" force="true"/>
         <env name="STRIPE_WEBHOOK_KEY" value="" force="true"/>
         <env name="APP_MAINTENANCE_DRIVER" value="file"/>
